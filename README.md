@@ -8,6 +8,7 @@ Alter games
 - Angel (@AngelRamos159) (Capitán) [Capitán / Líder Técnico]
 - Enyelberth (@ramirezenyelberth12-ux) [Diseñador UI/UX]
 - Jordi (@jordinlopez002-png) [Arquitecto de Software]
+- Giansel (@Giansel66) [Verificador / QA (Pruebas)]
 
 # Descripción del Proyecto
 Juego de esquivar obstáculos con el ritmo de la música y hacer puzzles
